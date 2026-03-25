@@ -1,0 +1,7 @@
+{
+  "name": "Flexship Tracker",
+  "description": "A comprehensive tracking management system for logistics startups featuring public tracking, shipment CRUD, user management, and AI-powered status insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
